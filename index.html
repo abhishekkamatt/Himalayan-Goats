@@ -161,8 +161,8 @@ footer{background:#07101f;text-align:center;padding:24px 16px calc(24px + env(sa
 
 <script>
 (function(){
-  // Launch = 56 days from 11 Oct 2026 (end of day, IST). Change this date to move the launch.
-  var LAUNCH=new Date('2026-12-06T23:59:59+05:30').getTime();
+  // Launch = 6 Dec 2026 + 72 days = 16 Feb 2027 (end of day, IST). Change this date to move the launch.
+  var LAUNCH=new Date('2027-02-16T23:59:59+05:30').getTime();
   var E=function(i){return document.getElementById(i)};
   function p(n){return String(n).padStart(2,'0')}
   function setv(id,v){var e=E(id);if(e.textContent!==v){var first=!e.dataset.s;e.textContent=v;e.dataset.s=1;if(!first){e.classList.remove('t');void e.offsetWidth;e.classList.add('t')}}}
