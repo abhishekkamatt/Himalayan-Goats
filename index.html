@@ -109,6 +109,10 @@ form button svg{width:calc(16*var(--u));height:calc(16*var(--u));stroke:#0a1424;
 .info h2{font-size:.78rem;letter-spacing:.4em;font-weight:600;margin:0 0 14px}
 .info p{margin:0;color:var(--ink3);line-height:1.8;font-size:.92rem;font-weight:300}
 footer{background:#07101f;text-align:center;padding:24px 16px calc(24px + env(safe-area-inset-bottom,0px));font-size:.68rem;letter-spacing:.25em;color:var(--ink3);border-top:1px solid rgba(254,254,253,.1)}
+.credit{margin:0 0 14px;font-size:.9rem;letter-spacing:.08em;color:var(--ink2)}
+.credit a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hair);transition:border-color .2s}
+.credit a:hover{border-color:var(--ink)}
+.credit strong{font-weight:700}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -153,11 +157,11 @@ footer{background:#07101f;text-align:center;padding:24px 16px calc(24px + env(sa
 </section>
 
 <section class="info">
-  <div id="about"><h2>ABOUT</h2><p>Himalayan Goats is an extreme trekking company built for people who want bigger trails and higher dreams. Untouched routes, real adventures, led by people who live for the mountains.</p></div>
-  <div id="treks"><h2>TREKS</h2><p>Our first treks are being finalised right now. Leave your email above and you will be the first to know when bookings open.</p></div>
-  <div><h2>CONTACT</h2><p>Want to get in touch before we launch? Drop your email in the box at the top of this page and we will reach out.</p></div>
+  <div id="about"><h2>ABOUT</h2><p>Himalayan Goats is an extreme trekking company for people who want bigger trails and higher dreams. Untouched routes and real adventures, led by people who live for the mountains.</p></div>
+  <div id="treks"><h2>TREKS</h2><p>We're finalising our first treks right now. Leave your email above and you'll be the first to know when bookings open.</p></div>
+  <div><h2>CONTACT</h2><p>Want to get in touch before we launch? Drop your email in the box above and we'll reach out to you.</p></div>
 </section>
-<footer>&copy; <span id="yr"></span> HIMALAYAN GOATS</footer>
+<footer><p class="credit">Crafted by <a href="https://www.instagram.com/ekparinda__/" target="_blank" rel="noopener"><strong>@ekparinda__</strong></a></p>&copy; <span id="yr"></span> HIMALAYAN GOATS</footer>
 
 <script>
 (function(){
@@ -204,7 +208,7 @@ footer{background:#07101f;text-align:center;padding:24px 16px calc(24px + env(sa
     e.preventDefault();
     if(!/^\S+@\S+\.\S+$/.test(em.value)){msg.textContent='Please enter a valid email address.';return}
     if(ENDPOINT){fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em.value})}).catch(function(){})}
-    msg.textContent="Thank you! We'll notify you at launch.";em.value='';
+    msg.textContent="Thank you! We'll let you know the moment we launch.";em.value='';
   });
 })();
 </script>
