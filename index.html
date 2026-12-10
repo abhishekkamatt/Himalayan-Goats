@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 /* Design grid: reference artboard is 1024x1536. --u = 1 design pixel, so every size below is a design-px value. */
 :root{
@@ -110,9 +111,9 @@ form button svg{width:calc(16*var(--u));height:calc(16*var(--u));stroke:#0a1424;
 .info p{margin:0;color:var(--ink3);line-height:1.8;font-size:.92rem;font-weight:300}
 footer{background:#07101f;text-align:center;padding:24px 16px calc(24px + env(safe-area-inset-bottom,0px));font-size:.68rem;letter-spacing:.25em;color:var(--ink3);border-top:1px solid rgba(254,254,253,.1)}
 .credit{margin:0 0 14px;font-size:.9rem;letter-spacing:.08em;color:var(--ink2)}
-.credit a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hair);transition:border-color .2s}
-.credit a:hover{border-color:var(--ink)}
-.credit strong{font-weight:700}
+.credit a{color:var(--ink);text-decoration:none}
+.credit .sign{display:inline-block;margin-left:.35em;font-family:'Great Vibes','Brush Script MT',cursive;font-size:2.1rem;font-weight:400;letter-spacing:0;line-height:1;vertical-align:-.12em;transition:opacity .2s,transform .2s}
+.credit .sign:hover{opacity:.85;transform:rotate(-2deg)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -161,7 +162,7 @@ footer{background:#07101f;text-align:center;padding:24px 16px calc(24px + env(sa
   <div id="treks"><h2>TREKS</h2><p>We're finalising our first treks right now. Leave your email above and you'll be the first to know when bookings open.</p></div>
   <div><h2>CONTACT</h2><p>Want to get in touch before we launch? Drop your email in the box above and we'll reach out to you.</p></div>
 </section>
-<footer><p class="credit">Crafted by <a href="https://www.instagram.com/ekparinda__/" target="_blank" rel="noopener"><strong>@ekparinda__</strong></a></p>&copy; <span id="yr"></span> HIMALAYAN GOATS</footer>
+<footer><p class="credit">Crafted by <a class="sign" href="https://www.instagram.com/ekparinda__/" target="_blank" rel="noopener" aria-label="ekparinda on Instagram">Ekparinda</a></p>&copy; <span id="yr"></span> HIMALAYAN GOATS</footer>
 
 <script>
 (function(){
